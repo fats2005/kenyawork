@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+mtaaconnect.db
+instance/
+.DS_Store
